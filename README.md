@@ -1,6 +1,6 @@
 # 1plus1doc（1+1 开发文档 Skill）
 
-一个 Antigravity / Gemini Agent Skill：为一个功能主题整理或审阅成对的 Markdown 文档——《需求分析》+《解决思路 / 实现说明》。
+一个通用Agent Skill：为一个功能主题整理或审阅成对的 Markdown 文档——《需求分析》+《解决思路 / 实现说明》。
 
 ## 安装
 
